@@ -4,6 +4,7 @@ Snippet Prototype Based on Oblitum Fork
 ====
 
 * [X] Make completion suggestions return all overloads
+ * [X] Revert the change which removes the parameter list from the completion suggestion
  * [ ] Test that this is sensible in the case of _loads_ of overloads
 
 * [ ] Supply placeholder information back to the client
